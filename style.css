@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: #1d1d1f;
+}
+
+/* HEADER */
+.header {
+    padding: 20px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    background: #f3f3f3;
+    padding: 10px 14px;
+    border-radius: 8px;
+    width: 340px;
+}
+
+.search input {
+    border: none;
+    background: none;
+    margin-left: 10px;
+    width: 100%;
+}
+
+.icon {
+    width: 20px;
+}
+
+.basket-btn {
+    background: #ffc727;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+/* HERO */
+.hero {
+    padding: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-text h1 {
+    font-size: 44px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    background: #ffc727;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 8px;
+}
+
+.hero-books {
+    display: flex;
+    gap: 30px;
+}
+
+.hero-books img {
+    width: 486px;
+    height: 378px;
+    top: 156px;
+    left: 853px;
+    angle: 0 deg;
+    opacity: 1;
+
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 100px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+/* 🔥 ВАЖНО: GRID */
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(300px, 1fr));
+    gap: 80px;
+}
+
+.book-card {
+    max-width: 360px;
+}
+
+.book-card img {
+    width: 180px;
+    height: 250px;
+    top: 15px;
+    left: 15px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 5px;
+
+}
+
+.book-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.book-desc {
+    font-size: 14px;
+    color: #6b6b6b;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.price-row {
+    margin-bottom: 16px;
+}
+
+.price {
+    font-weight: bold;
+}
+
+.old {
+    margin-left: 10px;
+    color: #999;
+    text-decoration: line-through;
+}
+
+.book-card button {
+    background: #ffc727;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+
